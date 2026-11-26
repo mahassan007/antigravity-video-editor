@@ -25,3 +25,8 @@ Check Node.js and npm, install a compatible current LTS runtime if missing, and 
 Use the bundled font files in assets/fonts/. Generate and inspect font-preview.html under outputs/setup/, with all four families, mixed-language samples and Nastaliq line spacing. Confirm actual family selection and successful Urdu joining in the rendering engine. Correct font loading and clipping before declaring typography ready.
 
 Read image-service.example.json and MOTION.md. Report whether a connected image-generation tool or configured custom HTTP service is available. Image generation may remain unconfigured while other editing features are ready. Never report a custom service connected until an actual sample image is returned and inspected.
+
+## Reusable engine dependencies
+
+Install engine/requirements.txt into the workspace .venv for faster-whisper, numpy and Pillow. Verify imports and multilingual transcription on a short clip. Read ENGINE.md for command paths. Read ONBOARDING.md and reuse existing choices. Generate brand/font previews before confirming changes to brand.json. The imported storyboard tool uses the installed HyperFrames CLI. Check its snapshot command syntax for the installed release before running. A source-only compile check does not establish browser/render compatibility.
+

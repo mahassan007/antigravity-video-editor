@@ -1,0 +1,14 @@
+{
+  "background": "#111111",
+  "text": "#FFFFFF",
+  "accent": "#34D399",
+  "font_title": "Inter",
+  "font_body": "Inter",
+  "font_mono": "monospace",
+  "font_urdu": "Noto Nastaliq Urdu",
+  "caption_size": 56,
+  "caption_position": "bottom",
+  "sfx": [],
+  "music": true,
+  "max_hold": 4.5
+}

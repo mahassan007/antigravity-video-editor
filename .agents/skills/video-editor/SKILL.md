@@ -23,3 +23,8 @@ The caption choice and approval questions can be bundled with the reference repo
 Use the verified interpreter and Whisper in the workspace .venv. Whisper provides transcript timings. Correct the text and remap timings after cuts. Use FFmpeg for original footage and audio assembly and HyperFrames for approved motion graphics. Consult the installed HyperFrames skills and CLI help for the installed release before writing compositions. Preserve the original recorded face and voice.
 
 For reference sampling, the existing reference_frames.py extracts nominal half-second samples and a scene-change log. Those samples are an overview. Extract additional timestamps with FFmpeg around every cut, transition or moving graphic, and inspect adjacent frames before describing motion.
+
+## Reusable tools and onboarding
+
+Read ENGINE.md before using imported motion templates, caption generation, pause trimming, storyboards or final audio checks. Follow ONBOARDING.md for creator/design setup. Read brand.json and feedback.md when present. Existing job preferences take precedence. Save permanent user feedback as dated rules only when requested for future videos.
+

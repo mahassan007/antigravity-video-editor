@@ -31,3 +31,6 @@ Use a supplied music file in the job folder or b-roll/music/. If absent, propose
 Render original footage and original edited audio through FFmpeg, compositing approved graphics and B-roll. Use H.264, yuv420p, AAC and the approved dimensions, fitting/padding to preserve framing unless the user approves a crop. Write to a temporary MP4 and rename after successful completion.
 
 Probe the finished file, check full decode for errors, compare duration and streams, and inspect rendered frames at every cut, caption boundary, graphic and B-roll boundary. Check the complete output in playback where possible. Compare the reference report with the final edit in review.md, listing applied techniques and deliberate adaptations. Check caption readability and sync, Urdu joining and clipping, portrait appearance, audio continuity and music balance. Fix observed problems and rerender. Record checks that could not be performed. Never label an unplayed export as fully watched or approved.
+
+Use ENGINE.md for repeatable CLI tools and reusable motion graphics. Create a visual storyboard before the representative preview and obtain approval for the shot plan. Use the same kept intervals on source audio and video. For vertical compositions, verify layout adaptation in the preview. Follow ONBOARDING.md to reuse brand choices and remember permanent feedback.
+
