@@ -17,3 +17,11 @@ Detect the OS and architecture. Use its supported package manager or official di
 ## Report after setup
 
 List the verified versions and executable locations, the full paths for all four workspace folders and both editing documents, and any remaining blocker. A setup-only request ends after verification and reporting. If an edit was requested, continue with the edit once its dependencies are ready.
+
+## Visual editing setup
+
+Check Node.js and npm, install a compatible current LTS runtime if missing, and verify HyperFrames with its version command and doctor. Use the official heygen-com/hyperframes setup instructions for the installed release and install matching core skills, including reverse-any-video and style-sampling. Resolve browser and media dependencies reported by doctor. Verify a small local motion render and retain its path and actual verification results.
+
+Use the bundled font files in assets/fonts/. Generate and inspect font-preview.html under outputs/setup/, with all four families, mixed-language samples and Nastaliq line spacing. Confirm actual family selection and successful Urdu joining in the rendering engine. Correct font loading and clipping before declaring typography ready.
+
+Read image-service.example.json and MOTION.md. Report whether a connected image-generation tool or configured custom HTTP service is available. Image generation may remain unconfigured while other editing features are ready. Never report a custom service connected until an actual sample image is returned and inspected.

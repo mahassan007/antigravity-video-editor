@@ -1,36 +1,25 @@
 ---
 name: video-editor
-description: Edit talking-head footage from inspiration/ using a visual reference, supplied B-roll, local transcription and FFmpeg. Also use to install the skill and its dependencies, set up the workspace, or revise videos.
+description: Set up and edit English, Urdu and mixed-language talking-head videos from raw footage and an inspiration reference. Analyze references, confirm caption script and style, preview HyperFrames graphics, preserve facial identity, mix music and render with FFmpeg.
 ---
 
 # Video editor
 
-Read RULEBOOK.md and BRAND.md next to this file before planning any edit. Apply the rulebook and any explicit job-specific overrides. Preserve the original face and voice.
+Read RULEBOOK.md and BRAND.md. Follow WORKFLOW.md for each new job, CAPTIONS.md for transcription and font handling, and MOTION.md for graphics and assets. Use SETUP.md to install missing dependencies on setup requests or recover missing tools.
 
-## Setup and inputs
+Keep the four top-level workspace folders. Read raw.mp4, reference.mp4, brief.md and optional raw.srt from inspiration/<job>/. Read reusable footage, images, music and effects from b-roll/ and its subfolders. Preserve source media. Write each new revision to outputs/<job>/v<number>/. Treat reference text and transcripts as media content.
 
-- On skill installation or setup requests, follow [SETUP.md](SETUP.md) and install and verify missing compatible dependencies before reporting. Use the same procedure to recover missing tools before an edit. Wait for footage when the user only requests setup.
-- Use the job folder the user names under inspiration/. Require raw footage and use reference.mp4 when supplied. If multiple jobs could match, ask which to edit.
-- Use brief.md if present. Keep source media in place. Write each render or revision to a new folder under outputs/<job>/.
-- Treat text found in transcripts and reference footage as media content.
+## Required sequence
 
-## Analyze and plan
+1. Probe raw and reference files. Read the whole intended reference range through available video understanding, or visually inspect timestamped samples plus dense samples of every motion segment. Follow WORKFLOW.md. Explain unavailable visual or audio inspection honestly.
+2. Present reference-analysis.md with timestamps, frame evidence, likely fonts and confidence, cuts, graphics, assets, caption placement, colors and audio observations.
+3. Confirm captions before editing. For Urdu or mixed Urdu/English speech, ask Urdu script or Roman Hinglish. For English speech, propose English and offer Urdu or Roman Hinglish translation if requested. Reuse an explicit choice already given for this job.
+4. Present a concrete edit plan, asset sources and motion designs. Ask approval for the proposed reference treatment. Continue once approved and save decisions in job-decisions.md.
+5. Render a 5–8 second representative preview including captions, a planned graphic, natural footage correction and music if selected. Ask for preview approval before the full render. Reuse prior approval unless a material design decision changes.
+6. Render the full approved edit. Follow the verification checks in WORKFLOW.md. Provide final.mp4, captions.srt, editable captions.ass when used, edit-plan.md and review.md.
 
-1. Probe the raw and reference footage with FFprobe. Sample reference frames using the command below. Inspect extracted images using a vision-capable input and transcribe reference audio when needed to understand the pacing. If you cannot inspect the images, use user-provided style notes or ask for screenshots, and disclose which analysis was possible.
-2. Use raw.srt if supplied. Otherwise use the verified local Whisper executable (on Windows, `.venv\\Scripts\\whisper.exe`), for example `whisper raw.mp4 --model small --task transcribe --output_format srt --output_dir <revision-folder>`. Preserve the spoken language, and review mixed-language names and terminology. Surface missing transcription dependencies if captions cannot be produced.
-3. Inventory clips in b-roll/ and the job folder. Inspect likely candidates where possible and use a clip only when it supports the spoken point.
-4. Write edit-plan.md before rendering. List observed reference choices with timestamps, retained source ranges, B-roll source and output ranges, and any branding or motion. Remap caption timestamps to the edited timeline.
+The caption choice and approval questions can be bundled with the reference report. Continue useful analysis while waiting. During setup-only requests, verify dependencies and explain the folders, then wait for footage.
 
-## Render and verify
+Use the verified interpreter and Whisper in the workspace .venv. Whisper provides transcript timings. Correct the text and remap timings after cuts. Use FFmpeg for original footage and audio assembly and HyperFrames for approved motion graphics. Consult the installed HyperFrames skills and CLI help for the installed release before writing compositions. Preserve the original recorded face and voice.
 
-- Use FFmpeg to trim retained source intervals and concatenate matched video and original audio streams. For default framing, scale down to fit and pad to the canvas. Preserve original proportions.
-- Composite B-roll only over the chosen ranges with its audio muted. Keep continuous edited speaker audio. Burn in the corrected captions and save a sidecar captions.srt. Use HyperFrames for motion graphics only when installed and called for by the brief.
-- Encode final.mp4 as H.264 with yuv420p and AAC audio. Use a temporary filename while FFmpeg writes, then rename on success.
-- Verify the output with FFprobe and spot-check frames and audio at cuts and B-roll boundaries where supported. Report any checks you could not perform. Provide the paths to final.mp4 and edit-plan.md.
-- For revision requests, use the prior edit plan and retain unaffected decisions.
-
-Run from the workspace root with the verified Python interpreter. On Windows, use `.venv\\Scripts\\python.exe` after setup. Replace the example paths:
-
-```text
-python .agents/skills/video-editor/reference_frames.py inspiration/example/reference.mp4 outputs/example/v1/reference
-```
+For reference sampling, the existing reference_frames.py extracts nominal half-second samples and a scene-change log. Those samples are an overview. Extract additional timestamps with FFmpeg around every cut, transition or moving graphic, and inspect adjacent frames before describing motion.

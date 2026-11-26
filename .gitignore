@@ -9,3 +9,4 @@
 .env.*
 __pycache__/
 /.venv/
+/image-service.local.json

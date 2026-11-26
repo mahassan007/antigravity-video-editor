@@ -1,0 +1,12 @@
+{
+  "endpoint": "",
+  "api_key_env": "VIDEO_EDITOR_IMAGE_API_KEY",
+  "model": "",
+  "response_mode": "json_base64",
+  "request": {
+    "prompt": "<approved prompt>",
+    "size": "1024x1024",
+    "response_format": "b64_json"
+  },
+  "response_contract": "JSON data[0].b64_json or image bytes when response_mode is image_bytes"
+}

@@ -28,3 +28,15 @@ Example job folder: `inspiration/broken-links/`. Copy `inspiration/BRIEF.templat
 > Use the video-editor skill to edit inspiration/broken-links and render the MP4.
 
 Media and renders in these folders are ignored by Git by default. The rules and colors are editable starter defaults.
+
+## Reference review workflow
+
+The editor now presents a timestamped reference analysis before editing. Choose Urdu script or Roman Hinglish for Urdu/mixed speech, or English for English footage. Approve the style plan, then review a 5–8 second preview before the full render. Explicit job preferences are reused.
+
+Four font families and their licenses are included under .agents/skills/video-editor/assets/fonts/. Setup creates a visual font preview. Jameel Noori Nastaleeq can be supplied locally.
+
+The workflow includes modest exposure/color correction with facial identity preserved, approved background music with speech ducking, and editable HyperFrames graphics. Put a music track in the job folder or b-roll/music/. See WORKFLOW.md, CAPTIONS.md and MOTION.md beside SKILL.md for the full instructions.
+
+For custom image generation, configure image-service.local.json using the provided example and provider documentation. A real endpoint and successful sample request are required. This repository supplies configuration and agent instructions for the service connection.
+
+After updating, ask Antigravity to read the new skill, verify HyperFrames and font rendering, then analyze your reference and ask your caption preference.
