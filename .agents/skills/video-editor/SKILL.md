@@ -28,3 +28,7 @@ For reference sampling, the existing reference_frames.py extracts nominal half-s
 
 Read ENGINE.md before using imported motion templates, caption generation, pause trimming, storyboards or final audio checks. Follow ONBOARDING.md for creator/design setup. Read brand.json and feedback.md when present. Existing job preferences take precedence. Save permanent user feedback as dated rules only when requested for future videos.
 
+
+## Additional renderers and numbered styles
+
+Read EXTENSIONS.md before using video-use, Remotion or numbered effect recipes. Run the setup_extensions.py helper for extra dependencies and official Remotion skills. For "style 03" resolve extensions/motion-library/catalog.json. Keep reference and preview approval, caption script choice, original facial identity and job asset requirements in force.

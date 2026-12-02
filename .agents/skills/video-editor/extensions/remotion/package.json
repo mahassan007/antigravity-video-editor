@@ -1,0 +1,21 @@
+{
+  "name": "video-editor-motion",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.tsx",
+    "compositions": "remotion compositions src/index.tsx",
+    "render": "remotion render src/index.tsx",
+    "still": "remotion still src/index.tsx"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "remotion": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "typescript": "5.8.3"
+  }
+}

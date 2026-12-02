@@ -10,3 +10,12 @@
 __pycache__/
 /.venv/
 /image-service.local.json
+
+/.integrations/
+/.agents/skills/remotion-best-practices/
+**/node_modules/
+**/.cache/
+
+/.agents/skills/video-editor/extensions/remotion/public/
+
+/.agents/skills/remotion-best-practices

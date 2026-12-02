@@ -1,0 +1,19 @@
+{
+  "video-use": {
+    "repository": "browser-use/video-use",
+    "commit": "43cfc566833548093455c9d4a46bd69913b7e552",
+    "license": "MIT",
+    "vendored": "video-use"
+  },
+  "motion-library": {
+    "repository": "inspiriflow/awesome-motion-graphics",
+    "commit": "a2d8a7ad8c9284f5c69e0d04788ced968e8dead3",
+    "license": "MIT",
+    "vendored": "motion-library"
+  },
+  "remotion-skills": {
+    "repository": "remotion-dev/skills",
+    "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+    "installation": "setup_extensions.py --remotion-skills"
+  }
+}

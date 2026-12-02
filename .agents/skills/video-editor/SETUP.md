@@ -30,3 +30,7 @@ Read image-service.example.json and MOTION.md. Report whether a connected image-
 
 Install engine/requirements.txt into the workspace .venv for faster-whisper, numpy and Pillow. Verify imports and multilingual transcription on a short clip. Read ENGINE.md for command paths. Read ONBOARDING.md and reuse existing choices. Generate brand/font previews before confirming changes to brand.json. The imported storyboard tool uses the installed HyperFrames CLI. Check its snapshot command syntax for the installed release before running. A source-only compile check does not establish browser/render compatibility.
 
+
+## Additional editing tools
+
+Follow EXTENSIONS.md. Use the existing .venv to run setup_extensions.py --python-deps --remotion-skills --remotion-runtime on a full extension setup request. Verify each component and report any failures. Remotion setup checks out the recorded official skill version locally. Use the installed HyperFrames CLI from PATH for imported engine package scripts. Report the actual CLI version and check a small render before declaring it ready.

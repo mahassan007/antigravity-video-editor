@@ -40,3 +40,15 @@ The workflow includes modest exposure/color correction with facial identity pres
 For custom image generation, configure image-service.local.json using the provided example and provider documentation. A real endpoint and successful sample request are required. This repository supplies configuration and agent instructions for the service connection.
 
 After updating, ask Antigravity to read the new skill, verify HyperFrames and font rendering, then analyze your reference and ask your caption preference.
+
+## Additional editing tools and style catalog
+
+The skill now includes browser-use/video-use's MIT editing helpers and a numbered catalog of 45 MIT effect recipes from inspiriflow/awesome-motion-graphics. Seven portrait Remotion starter compositions are included for titles, keyword captions, glass panels, reel orbit, reel wall, nested zoom and text behind the subject.
+
+Read .agents/skills/video-editor/EXTENSIONS.md. To install the extra dependencies and the official Remotion skills, run with the workspace's .venv Python:
+
+    python .agents/skills/video-editor/setup_extensions.py --python-deps --remotion-skills --remotion-runtime
+
+Open extensions/motion-library/catalog.html relative to the skill folder to browse numbered styles. Catalog recipes require job-specific media and preview approval. Starter compositions provide a runnable foundation for common effects. Local Whisper remains available without a cloud transcription key. Optional ElevenLabs transcription and subject-matting models have separate configuration requirements. Remotion usage is subject to its own license terms.
+
+See extensions/RESEARCH.md for reuse decisions and sources. An update installs code and instructions; the local agent must run the setup and render checks on the user's computer.
